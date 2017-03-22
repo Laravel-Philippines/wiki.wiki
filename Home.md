@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Learn about our [community guidelines](https://github.com/Laravel-Philippines/wiki/wiki/Community-Help-Guidelines)
